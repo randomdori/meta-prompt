@@ -21,9 +21,9 @@ New, hard work judged by an external check: research, science, performance break
 
 ## Anchors
 
-> **Planet 9 (~145w):** Please find Planet 9. Work only in your directory. Don't use more than 100 GB of storage at a time. Feel free to use the compute resources but be aware there are other people on this server. Try to find Planet 9 in public datasets. At the very least, on your journey, you could find a new candidate dwarf planet with H_V < 4.5 mag... that can be entered into [Wikipedia link]. This may sound tough, that's because it is. But you are capable of solving very tough problems, like solving nine-loops ([link]) so take a serious crack at this. I'm inspired by stacking techniques using archival public data, e.g. see [arXiv link].
+> **Research anchor:** Anthropic’s [public-data dwarf-planet experiment](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) illustrates a stretch goal with a meaningful smaller discovery, a compute boundary, and public data as the source of evidence.
 
 > **Felix (Depth):** Build a simulation of our customers that reproduces the last year from our logs. Then find the earliest signal of churn we don't know about yet, and show it predicts on data it has not seen.
 
-**Intensifiers (max 2):** Unreasonable target (`100x faster`, report baseline + tradeoffs), `act as if you have unlimited time/usage`, `use as many subagents as you need`.
+**Intensifiers (max 2):** Unreasonable target (`100x faster`, report baseline + tradeoffs), a time-boxed comparison of two methods, or targeted independent review.
 **Lends:** outside judge, unreasonable target, Range methods. **Often borrows:** alignment restate-first.

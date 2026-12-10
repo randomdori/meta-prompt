@@ -1,0 +1,6 @@
+interface:
+  display_name: "Meta Prompt"
+  short_description: "Turn rough notes into a working-agent brief"
+  default_prompt: "Use $meta-prompt to turn these notes into a paste-ready brief for my working agent."
+policy:
+  allow_implicit_invocation: false

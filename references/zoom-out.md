@@ -24,7 +24,7 @@ Translate nouns to the medium: *code* (abstractions/branches/types), *docs/decks
 
 > **Compact reset (~55w):** Before you do anything, take 10 steps back. Read the raw history (not summaries), with strong recency bias. What are my real intentions here, not the literal words I typed? Question every big-picture decision. Approach this from first principles as if you were the best person in the world at this problem. Then ruthlessly simplify.
 
-> **Gabriel:** *"90% of what I said doesn't matter; find the 10% that does... every hard rule costs 10 IQ, treat this as pointers."* / *"Why build a whole system when we could copy what exists and wire it up 50x cheaper—or one model call for 5 minutes?"* / *"If something that should be 100% isn't 100%, or 0% isn't 0%, start there."* / *"Is this AI slop? Then I'm mode collapsed—broaden my horizons."* / *"Stomach test: 'holy fuck, i get it, this is so much simpler and closer to what I actually wanted' + 'oh wow, i didn't think about that.'"*
+> **Gabriel Petersson:** See [“the master prompt (fix any vibecoded project)”](https://x.com/gabriel1/status/2130749150522114306) for a project reset that starts from the user’s underlying intent, looks for ways to remove complexity, and asks for evidence that the simpler version works.
 
 **Intensifiers (max 2):** `remove 50% while improving quality`, `take 10 steps back`, `prove it, don't assume it`.
 **Lends:** lie-detector proof, blind zero-context reviewer, batched numbered questions, `"or should I just go ahead?"`. **Often borrows:** from-scratch question.
